@@ -1,0 +1,23 @@
+{
+  "name": "karybase",
+  "version": "0.2.0",
+  "description": "Read inventory, purchasing, project and sales data from Karybase ERP, and update projects, Pages and linked work with undo.",
+  "icon": "assets/logo-icon.png",
+  "author": {
+    "name": "Karybase",
+    "email": "support@karybase.com",
+    "url": "https://www.karybase.com"
+  },
+  "homepage": "https://www.karybase.com",
+  "privacyPolicyUrl": "https://www.karybase.com/privacy-policy",
+  "repository": "https://github.com/Karybase/karybase-claude-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "karybase",
+    "erp",
+    "inventory",
+    "purchasing",
+    "projects",
+    "mcp"
+  ]
+}

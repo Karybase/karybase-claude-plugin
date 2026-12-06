@@ -1,0 +1,18 @@
+{
+  "name": "karybase",
+  "owner": {
+    "name": "Karybase",
+    "email": "support@karybase.com"
+  },
+  "metadata": {
+    "description": "Official Karybase plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "karybase",
+      "source": "./plugins/karybase",
+      "description": "Read inventory, purchasing, project and sales data from Karybase ERP, and update projects, Pages and linked work with undo.",
+      "category": "productivity"
+    }
+  ]
+}

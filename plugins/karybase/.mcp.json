@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "karybase": {
+      "type": "http",
+      "url": "https://api.karybase.com/mcp"
+    }
+  }
+}
