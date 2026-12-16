@@ -78,7 +78,7 @@ How to write well:
 1. Read before you write. Use `get_project_detail`, `list_project_pages`, and `read_project_document` to find the IDs and the current text. Pass the `updatedAt` you read as `expectedUpdatedAt`. Karybase then rejects the write if someone changed the content in the meantime.
 2. Choose the smallest `mode` for `write_project_content`. `append` adds to the end. `replace_section` replaces the body under one heading and keeps the heading. `replace` overwrites everything. If no heading matches, the error lists the available headings.
 3. Write Markdown. Link to another work item with `project:PROJECT_ID` and to a Page with `page:PROJECT_ID/PAGE_ID`.
-4. Group related changes with `apply_project_edits` (up to 25 edits), for example a task, its Pages, and its links. A later edit can use an earlier result: `"$0.projectId"` is the project created by edit 0, and `"$1.pageId"` is the Page created by edit 1. If one edit fails, none are applied.
+4. Group related changes with `apply_project_edits` (up to 25 edits), for example a task, its Pages, and its links. A later edit can use the project or Page ID created by an earlier edit, with the reference syntax given in the tool description. If one edit fails, none are applied.
 5. A link in Page text and a linked-work record are separate. Use `link_projects` when the relationship should appear on the project.
 6. Report what changed and keep the `undoId`s available. Confirm before broad rewrites or deletes the user did not ask for.
 

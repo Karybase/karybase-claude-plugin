@@ -1,6 +1,6 @@
 {
   "name": "karybase",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Read inventory, purchasing, project and sales data from Karybase ERP, and update projects, Pages and linked work with undo.",
   "icon": ".claude-plugin/icon.png",
   "author": {

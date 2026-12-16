@@ -9,7 +9,7 @@ Karybase is an enterprise resource planning (ERP) platform that brings business 
 
 ## Choose the domain
 
-| Domain | What teams use it for | Agent workflow |
+| Domain | What teams use it for | How to help |
 | --- | --- | --- |
 | Inventory | Manage the item catalog, stock by location, and replenishment. | Use `list_inventory_items` for a stock table and `list_locations` for location lookup. Use [Inventory Replenishment](../inventory-replenishment/SKILL.md) for low stock and restocking. |
 | Purchases | Manage suppliers and purchase orders and track incoming supply. | Use `list_purchase_orders` for a purchase order table. Use [Purchase Coverage](../purchase-coverage/SKILL.md) for supplier and outstanding supply questions. |
@@ -40,7 +40,7 @@ Request and report only the fields needed to answer the question.
 Use `search_api` and `execute_code` when Search finds a query that answers the request. Use the relevant named tool when the query is unavailable or does not return the needed data. The current Search and Execute catalog supports product sales rankings.
 
 1. Call `search_api` with a phrase such as `"top products by units sold"`. It returns the query signature and the connected `organizationId`.
-2. Call `execute_code` with one program, `export default async (api) => { ... }`. Use the exact method, argument names, and organization ID from Search. Pass the start and end as epoch milliseconds for a date range of up to 32 days. For a named location, resolve its ID with `list_locations`.
+2. Call `execute_code` with one program in the form that Search describes. Use the exact method, argument names, and organization ID from Search. Pass the start and end as epoch milliseconds for a date range of up to 32 days. For a named location, resolve its ID with `list_locations`.
 3. Return the requested number of product names and unit totals. Say when the report is empty or no matching query is available.
 
 ## Saved AI skills
